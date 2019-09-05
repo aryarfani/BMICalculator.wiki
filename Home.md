@@ -1,0 +1,2 @@
+Welcome to the BMICalculator wiki!
+![cek](https://doc-0s-1g-docs.googleusercontent.com/docs/securesc/6r35otokdan4f1d1cl8jnghmr7u2agfs/rl28jjn6684af4s2po0ee9516iurn7i6/1567656000000/11497014680924805974/11497014680924805974/1-gGuVvjKKAHAG3k_9x6s-ki7w9yksUNk?e=view)
